@@ -1,0 +1,11 @@
+# Ignore node modules and build output
+node_modules
+dist
+dist-ssr
+.vercel
+
+# Ignore large video files to stay under the 100MB upload limit
+*.mp4
+*.mov
+src/assets/videos/
+public/videos/
